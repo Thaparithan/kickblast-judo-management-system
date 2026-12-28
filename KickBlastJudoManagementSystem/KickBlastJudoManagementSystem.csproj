@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{04923DEC-9BBC-4A07-A2CD-A0026382ECFA}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>KickBlastJudoManagementSystem</RootNamespace>
+    <AssemblyName>KickBlastJudoManagementSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\AthleteService.cs" />
+    <Compile Include="Classes\CoachingService.cs" />
+    <Compile Include="Classes\CompetitionEntryService.cs" />
+    <Compile Include="Classes\CompetitionService.cs" />
+    <Compile Include="Classes\FeeCalculationService.cs" />
+    <Compile Include="Classes\FeeSummaryService.cs" />
+    <Compile Include="Classes\ReportService.cs" />
+    <Compile Include="Classes\TrainingPlanService.cs" />
+    <Compile Include="Classes\WeightCategoryService.cs" />
+    <Compile Include="DataAccess\DatabaseHelper.cs.cs" />
+    <Compile Include="Classes\LoginService.cs" />
+    <Compile Include="forms\frmAthleteManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\frmAthleteManagement.Designer.cs">
+      <DependentUpon>frmAthleteManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\frmCoaching.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\frmCoaching.Designer.cs">
+      <DependentUpon>frmCoaching.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\frmCompetitionEntry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\frmCompetitionEntry.Designer.cs">
+      <DependentUpon>frmCompetitionEntry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\frmCompetitions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\frmCompetitions.Designer.cs">
+      <DependentUpon>frmCompetitions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\frmDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\frmDashboard.Designer.cs">
+      <DependentUpon>frmDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\frmFeeCalculation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\frmFeeCalculation.Designer.cs">
+      <DependentUpon>frmFeeCalculation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\frmFeeSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\frmFeeSummary.Designer.cs">
+      <DependentUpon>frmFeeSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\frmReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\frmReports.Designer.cs">
+      <DependentUpon>frmReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\frmTrainingPlans.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\frmTrainingPlans.Designer.cs">
+      <DependentUpon>frmTrainingPlans.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\frmWeightCategories.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\frmWeightCategories.Designer.cs">
+      <DependentUpon>frmWeightCategories.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="forms\frmAthleteManagement.resx">
+      <DependentUpon>frmAthleteManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\frmCoaching.resx">
+      <DependentUpon>frmCoaching.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\frmCompetitionEntry.resx">
+      <DependentUpon>frmCompetitionEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\frmCompetitions.resx">
+      <DependentUpon>frmCompetitions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\frmDashboard.resx">
+      <DependentUpon>frmDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\frmFeeCalculation.resx">
+      <DependentUpon>frmFeeCalculation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\frmFeeSummary.resx">
+      <DependentUpon>frmFeeSummary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\frmReports.resx">
+      <DependentUpon>frmReports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\frmTrainingPlans.resx">
+      <DependentUpon>frmTrainingPlans.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\frmWeightCategories.resx">
+      <DependentUpon>frmWeightCategories.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resocures\dslogo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resocures\dashboard_logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resocures\Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resocures\Theme.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resocures\Login_Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Clearbtn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2026-07-05 183736.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

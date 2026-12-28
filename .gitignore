@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+packages/
+TestResults/
+.DS_Store
+Thumbs.db
+desktop.ini
